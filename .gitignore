@@ -1,0 +1,23 @@
+# Node / NextJS
+node_modules/
+.next/
+dist/
+build/
+npm-debug.log
+package-lock.json
+.log
+
+# Rust / Cargo
+target/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
